@@ -1,4 +1,4 @@
-const CACHE_NAME = 'recepten-checklist-v22';
+const CACHE_NAME = 'recepten-checklist-v23';
 const ASSETS = [
   "./",
   "./index.html",

@@ -3610,7 +3610,7 @@ window.RECIPES = {
           "qty": 2.0,
           "qtyMax": null,
           "unit": "eetlepels",
-          "rest": "sherry"
+          "rest": "whisky"
         },
         {
           "id": "ing-4",
@@ -3640,7 +3640,7 @@ window.RECIPES = {
         }
       ],
       "steps": [
-        "Vermeng 50 ml mayonaise met 3 eetlepels slagroom, 2 eetlepels sherry, wat paprikapoeder en 1 eetlepel tomatenpuree.",
+        "Vermeng 50 ml mayonaise met 3 eetlepels slagroom, 2 eetlepels whisky, wat paprikapoeder en 1 eetlepel tomatenpuree.",
         "Breng op smaak met enkele druppels Worcestersaus en citroensap.",
         "Schep de saus door of over 300 gram krab en bestrooi met 1 eetlepel fijngehakte peterselie."
       ],
