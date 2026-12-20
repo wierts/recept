@@ -30,7 +30,8 @@ window.RECIPES = {
     "citroen_risotto_kip",
     "paella_valenciana",
     "crepes_suzette",
-    "reebout_grand_veneur"
+    "reebout_grand_veneur",
+    "krabcocktail"
   ],
   "recipes": {
     "butter_chicken": {
@@ -3571,6 +3572,80 @@ window.RECIPES = {
       ],
       "note": "Past de bout niet in de pan, laat de poelier dan het schenkeleind afzagen en stoof dat stuk mee voor de saus."
     }
+,
+    "krabcocktail": {
+      "title": "Krabcocktail",
+      "keuken": "Hollands",
+      "hoofdingredient": "Overig",
+      "categorie": "kerst",
+      "herkomst": "Handgeschreven recept (briefje)",
+      "time": "10 min",
+      "difficulty": "easy",
+      "difficultyLabel": "Makkelijk",
+      "servings": 4,
+      "ingredients": [
+        {
+          "id": "ing-0",
+          "qty": 300.0,
+          "qtyMax": null,
+          "unit": "gram",
+          "rest": "krab"
+        },
+        {
+          "id": "ing-1",
+          "qty": 50.0,
+          "qtyMax": null,
+          "unit": "ml",
+          "rest": "mayonaise"
+        },
+        {
+          "id": "ing-2",
+          "qty": 3.0,
+          "qtyMax": null,
+          "unit": "eetlepels",
+          "rest": "slagroom"
+        },
+        {
+          "id": "ing-3",
+          "qty": 2.0,
+          "qtyMax": null,
+          "unit": "eetlepels",
+          "rest": "sherry"
+        },
+        {
+          "id": "ing-4",
+          "text": "Paprikapoeder"
+        },
+        {
+          "id": "ing-5",
+          "qty": 1.0,
+          "qtyMax": null,
+          "unit": "eetlepel",
+          "rest": "tomatenpuree"
+        },
+        {
+          "id": "ing-6",
+          "text": "Worcestersaus"
+        },
+        {
+          "id": "ing-7",
+          "qty": 1.0,
+          "qtyMax": null,
+          "unit": "eetlepel",
+          "rest": "peterselie, fijngehakt"
+        },
+        {
+          "id": "ing-8",
+          "text": "Citroen (voor het sap)"
+        }
+      ],
+      "steps": [
+        "Vermeng 50 ml mayonaise met 3 eetlepels slagroom, 2 eetlepels sherry, wat paprikapoeder en 1 eetlepel tomatenpuree.",
+        "Breng op smaak met enkele druppels Worcestersaus en citroensap.",
+        "Schep de saus door of over 300 gram krab en bestrooi met 1 eetlepel fijngehakte peterselie."
+      ],
+      "note": "Kan ook met garnalen in plaats van krab; op het briefje stond eerst garnalen."
+    }
   },
   // Kerstmenu: per dag de gangen. Een gang verwijst naar een recept (slug, met "categorie": "kerst")
   // of is alleen tekst (bv. een gang die gasten verzorgen). Optioneel per gang: wijn, notitie.
@@ -3581,8 +3656,7 @@ window.RECIPES = {
       "gangen": [
         {
           "gang": "Voorgerecht",
-          "tekst": "Krabcocktail",
-          "notitie": "Recept volgt"
+          "recept": "krabcocktail"
         },
         {
           "gang": "Dessert",

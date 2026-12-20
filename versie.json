@@ -1,7 +1,20 @@
 {
-  "versie": "1.8.0",
+  "versie": "1.9.0",
   "datum": "2026-12-20",
   "geschiedenis": [
+    {
+      "versie": "1.9.0",
+      "datum": "2026-12-20",
+      "soort": "verbetering",
+      "omschrijving": "Nieuw kerstrecept: Krabcocktail (voorgerecht 1e kerstdag), met de cocktailsaus van het handgeschreven briefje.",
+      "commits": [
+        {
+          "hash": "",
+          "datum": "2026-12-20",
+          "titel": "v1.9.0 – Krabcocktail als kerstrecept (deze versie)"
+        }
+      ]
+    },
     {
       "versie": "1.8.0",
       "datum": "2026-12-20",
@@ -9,9 +22,9 @@
       "omschrijving": "Nieuwe tab 🎄 Kerst op de startpagina met het kerstmenu per dag en gang, inclusief wijn. Eerste kerstrecepten: Crêpes Suzette en Reebout grand veneur met witlof en kroketten.",
       "commits": [
         {
-          "hash": "",
-          "datum": "2026-12-20",
-          "titel": "v1.8.0 – Kersttab met kerstmenu en twee kerstrecepten (deze versie)"
+          "hash": "2699262",
+          "datum": "2026-12-20 15:57",
+          "titel": "v1.8.0 – Kersttab met kerstmenu en twee kerstrecepten"
         }
       ]
     },

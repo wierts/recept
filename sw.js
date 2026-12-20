@@ -1,4 +1,4 @@
-const CACHE_NAME = 'recepten-checklist-v21';
+const CACHE_NAME = 'recepten-checklist-v22';
 const ASSETS = [
   "./",
   "./index.html",
@@ -42,6 +42,8 @@ const ASSETS = [
   "./kip_piccata_kookinstructies.html",
   "./korma_boodschappenlijst.html",
   "./korma_kookinstructies.html",
+  "./krabcocktail_boodschappenlijst.html",
+  "./krabcocktail_kookinstructies.html",
   "./kung_pao_chicken_boodschappenlijst.html",
   "./kung_pao_chicken_kookinstructies.html",
   "./maple_bourbon_bbq_saus_boodschappenlijst.html",
