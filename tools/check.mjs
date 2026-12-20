@@ -67,6 +67,8 @@ if (data) {
     if (r.videoId != null && !/^[\w-]{11}$/.test(r.videoId)) w(`videoId "${r.videoId}" is geen geldig YouTube-id`);
     if (r.bronUrl != null && !/^https:\/\//.test(r.bronUrl)) w('bronUrl moet met https:// beginnen');
     if (r.note != null && typeof r.note !== 'string') w('note moet tekst of null zijn');
+    if (r.wijn != null && (typeof r.wijn !== 'string' || !r.wijn.trim())) w('wijn moet tekst zijn');
+    if (r.categorie != null && r.categorie !== 'kerst') w(`categorie "${r.categorie}" is onbekend (alleen "kerst")`);
 
     if (!Array.isArray(r.ingredients) || !r.ingredients.length) w('ingredients ontbreekt of is leeg');
     else {
@@ -92,6 +94,28 @@ if (data) {
     if (!Array.isArray(r.steps) || !r.steps.length) w('steps ontbreekt of is leeg');
     else r.steps.forEach((s, n) => { if (typeof s !== 'string' || !s.trim()) w(`stap ${n + 1} is leeg`); });
   }
+}
+
+// ---------------------------------------------------------------- kerstmenu
+if (data && data.kerstmenu != null) {
+  const GANGEN = ['Amuse', 'Voorgerecht', 'Soep', 'Tussengerecht', 'Hoofdgerecht', 'Bijgerecht', 'Kaas', 'Dessert'];
+  const inMenu = new Set();
+  if (!Array.isArray(data.kerstmenu)) fout('kerstmenu moet een lijst met dagen zijn');
+  else data.kerstmenu.forEach((dag, d) => {
+    const w = (m) => fout(`kerstmenu, dag ${d + 1}: ${m}`);
+    if (!dag.dag || typeof dag.dag !== 'string') w('"dag" ontbreekt');
+    if (!Array.isArray(dag.gangen) || !dag.gangen.length) { w('"gangen" ontbreekt of is leeg'); return; }
+    dag.gangen.forEach((g, n) => {
+      if (!GANGEN.includes(g.gang)) w(`gang ${n + 1}: "${g.gang}" is geen van: ${GANGEN.join(', ')}`);
+      if (g.recept != null) {
+        if (!data.recipes[g.recept]) w(`gang ${n + 1}: recept "${g.recept}" bestaat niet`);
+        else if (data.recipes[g.recept].categorie !== 'kerst') w(`gang ${n + 1}: recept "${g.recept}" mist "categorie": "kerst"`);
+        inMenu.add(g.recept);
+      } else if (!g.tekst) w(`gang ${n + 1}: heeft geen recept en geen tekst`);
+    });
+  });
+  slugs.filter(s => data.recipes[s].categorie === 'kerst' && !inMenu.has(s))
+    .forEach(s => let_op(`${s} is een kerstrecept maar staat niet in het kerstmenu (dan zie je het nergens op de index)`));
 }
 
 // ---------------------------------------------------------------- pagina's

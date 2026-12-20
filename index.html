@@ -157,6 +157,25 @@
     color: var(--muted);
   }
 
+  .badge.wijn { color: var(--ink); }
+
+  .tabs { display: flex; gap: 6px; padding: 4px; margin: 0 auto 16px; max-width: 420px; border: 1px solid var(--border); border-radius: 12px; background: rgba(127,127,127,0.06); }
+  .tab { flex: 1; border: 0; border-radius: 9px; background: none; color: var(--muted); font: inherit; font-size: .95rem; font-weight: 600; padding: 9px 12px; cursor: pointer; transition: all .2s ease; }
+  .tab:hover { color: var(--ink); }
+  .tab[aria-selected="true"] { background: var(--accent); color: var(--accent-ink, #fff); }
+  body[data-tab="kerst"] .search-wrap,
+  body[data-tab="kerst"] #filters,
+  body[data-tab="kerst"] #recipeGrid,
+  body[data-tab="kerst"] .cook-stats,
+  body[data-tab="kerst"] #searchEmpty { display: none; }
+  body:not([data-tab="kerst"]) #kerstView { display: none; }
+  .kerst-dag { font-size: 1.2rem; margin: 28px 0 12px; color: var(--ink); }
+  .kerst-dag:first-child { margin-top: 0; }
+  .gang { display: flex; flex-direction: column; gap: 8px; }
+  .gang-label { margin: 0; font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .gang .card { flex: 1; }
+  .menu-tekst h2 { color: var(--muted); font-weight: 500; }
+
   .badge.easy { border-color: #22c55e44; color: #22c55e; }
   .badge.medium { border-color: #f59e0b44; color: #f59e0b; }
   .badge.hard { border-color: #ef444444; color: #ef4444; }

@@ -1,7 +1,20 @@
 {
-  "versie": "1.7.0",
-  "datum": "2026-11-09",
+  "versie": "1.8.0",
+  "datum": "2026-12-20",
   "geschiedenis": [
+    {
+      "versie": "1.8.0",
+      "datum": "2026-12-20",
+      "soort": "verbetering",
+      "omschrijving": "Nieuwe tab 🎄 Kerst op de startpagina met het kerstmenu per dag en gang, inclusief wijn. Eerste kerstrecepten: Crêpes Suzette en Reebout grand veneur met witlof en kroketten.",
+      "commits": [
+        {
+          "hash": "",
+          "datum": "2026-12-20",
+          "titel": "v1.8.0 – Kersttab met kerstmenu en twee kerstrecepten (deze versie)"
+        }
+      ]
+    },
     {
       "versie": "1.7.0",
       "datum": "2026-11-09",
@@ -9,9 +22,9 @@
       "omschrijving": "Teller voor hoe vaak je een recept maakt: tik op de kookpagina op 'Vandaag gemaakt' (met ongedaan maken). De startpagina toont het aantal per recept, het totaal, en je kunt filteren op recepten die je nog niet hebt gemaakt. De teller geldt per toestel.",
       "commits": [
         {
-          "hash": "",
-          "datum": "2026-11-09",
-          "titel": "v1.7.0 – Teller voor hoe vaak je een recept maakt (deze versie)"
+          "hash": "a9a8041",
+          "datum": "2026-11-09 18:23",
+          "titel": "v1.7.0 – Teller voor hoe vaak je een recept maakt"
         }
       ]
     },

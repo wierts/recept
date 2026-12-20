@@ -64,6 +64,7 @@ function buildCard(slug, r, isFavorite) {
   if (r.time) addBadge(`⏱ ${r.time}`);
   if (r.difficultyLabel) addBadge(r.difficultyLabel, r.difficulty || '');
   if (gemaakt) addBadge(`🍳 ${gemaakt}× gemaakt`).title = 'Aantal keer gemaakt (op dit toestel)';
+  if (r.wijn) addBadge(`🍷 ${r.wijn}`, 'wijn');
   if (hasNote(slug)) addBadge('📝 notitie');
   card.appendChild(meta);
 
@@ -127,14 +128,88 @@ function renderFilters(recipes, nogNietGemaakt) {
   });
 }
 
+// Kerstmenu: per dag een kopje met de gasten en daaronder de gangen. Een gang is een receptkaart
+// of, zonder recept, een kaart met alleen tekst (bv. een gang die de gasten verzorgen).
+function renderKerst(data, favs) {
+  const view = document.createElement('section');
+  view.id = 'kerstView';
+  view.className = 'kerst-view';
+  (data.kerstmenu || []).forEach(dag => {
+    const h = document.createElement('h2');
+    h.className = 'kerst-dag';
+    h.textContent = dag.gasten ? `${dag.dag} · met ${dag.gasten}` : dag.dag;
+    const grid = document.createElement('div');
+    grid.className = 'grid';
+    (dag.gangen || []).forEach(g => {
+      const item = document.createElement('div');
+      item.className = 'gang';
+      const label = document.createElement('h3');
+      label.className = 'gang-label';
+      label.textContent = g.gang;
+      item.appendChild(label);
+      const r = g.recept && data.recipes[g.recept];
+      if (r) item.appendChild(buildCard(g.recept, r, favs.includes(g.recept)));
+      else {
+        const card = document.createElement('div');
+        card.className = 'card menu-tekst';
+        const t = document.createElement('h2');
+        t.textContent = g.tekst || g.gang;
+        card.appendChild(t);
+        const meta = document.createElement('div');
+        meta.className = 'card-meta';
+        [[g.wijn && `🍷 ${g.wijn}`, 'badge wijn'], [g.notitie, 'badge']].forEach(([text, cls]) => {
+          if (!text) return;
+          const b = document.createElement('span');
+          b.className = cls;
+          b.textContent = text;
+          meta.appendChild(b);
+        });
+        if (meta.childNodes.length) card.appendChild(meta);
+        item.appendChild(card);
+      }
+      grid.appendChild(item);
+    });
+    view.append(h, grid);
+  });
+  return view;
+}
+
+// Tabs boven het zoekveld: "Recepten" (alle gewone recepten) en "🎄 Kerst" (het kerstmenu).
+// De gekozen tab staat in body[data-tab]; zoeken.js onthoudt hem.
+function renderTabs() {
+  const anchor = document.querySelector('.search-wrap');
+  if (!anchor) return;
+  const bar = document.createElement('div');
+  bar.className = 'tabs';
+  bar.setAttribute('role', 'tablist');
+  [['', 'Recepten'], ['kerst', '🎄 Kerst']].forEach(([value, text]) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'tab';
+    b.dataset.tab = value;
+    b.textContent = text;
+    b.setAttribute('role', 'tab');
+    b.setAttribute('aria-selected', value === '' ? 'true' : 'false');
+    b.addEventListener('click', () => {
+      document.body.dataset.tab = value;
+      bar.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-selected', t === b ? 'true' : 'false'));
+    });
+    bar.appendChild(b);
+  });
+  anchor.before(bar);
+}
+
 export function initIndex(data) {
   initVersion();
 
   const grid = document.getElementById('recipeGrid');
   if (!grid) return;
   grid.innerHTML = '';
-  const slugs = (data.order || []).filter(s => data.recipes[s])
+  const alle = (data.order || []).filter(s => data.recipes[s])
     .concat(Object.keys(data.recipes).filter(s => !(data.order || []).includes(s)));
+  // Kerstrecepten staan alleen in de kersttab (als er een kerstmenu is).
+  const heeftKerst = Array.isArray(data.kerstmenu) && data.kerstmenu.length > 0;
+  const slugs = heeftKerst ? alle.filter(s => data.recipes[s].categorie !== 'kerst') : alle;
   const favs = getFavs();
   slugs.forEach(slug => grid.appendChild(buildCard(slug, data.recipes[slug], favs.includes(slug))));
   const aantallen = slugs.map(s => getCooked(s).length);
@@ -147,5 +222,10 @@ export function initIndex(data) {
     grid.before(stats);
   }
   renderFilters(slugs.map(s => data.recipes[s]), aantallen.filter(n => n === 0).length);
+  if (heeftKerst) {
+    renderTabs();
+    const leeg = document.getElementById('searchEmpty');
+    (leeg || grid).after(renderKerst(data, favs));
+  }
   initZoeken();
 }

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'recepten-checklist-v20';
+const CACHE_NAME = 'recepten-checklist-v21';
 const ASSETS = [
   "./",
   "./index.html",
@@ -28,6 +28,8 @@ const ASSETS = [
   "./chow_mein_kookinstructies.html",
   "./citroen_risotto_kip_boodschappenlijst.html",
   "./citroen_risotto_kip_kookinstructies.html",
+  "./crepes_suzette_boodschappenlijst.html",
+  "./crepes_suzette_kookinstructies.html",
   "./general_tsos_chicken_boodschappenlijst.html",
   "./general_tsos_chicken_kookinstructies.html",
   "./gratin_dauphinois_boodschappenlijst.html",
@@ -56,6 +58,8 @@ const ASSETS = [
   "./paella_valenciana_kookinstructies.html",
   "./ravioli_spinazie_citroen_boodschappenlijst.html",
   "./ravioli_spinazie_citroen_kookinstructies.html",
+  "./reebout_grand_veneur_boodschappenlijst.html",
+  "./reebout_grand_veneur_kookinstructies.html",
   "./risotto_sbirraglia_boodschappenlijst.html",
   "./risotto_sbirraglia_kookinstructies.html",
   "./sate_boodschappenlijst.html",

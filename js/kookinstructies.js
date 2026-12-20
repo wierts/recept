@@ -30,6 +30,12 @@ function renderHeader(recipe) {
     orig.textContent = recipe.origineleNaam;
     herkomstEl.append(herkomstEl.textContent ? ' · Origineel: ' : 'Origineel: ', orig);
   }
+  if (recipe.wijn) {
+    const w = document.createElement('p');
+    w.className = 'subtitle wijn-regel';
+    w.textContent = `🍷 Wijn: ${recipe.wijn}`;
+    herkomstEl.after(w);
+  }
   if (recipe.bronUrl) {
     const a = document.createElement('a');
     a.href = recipe.bronUrl;

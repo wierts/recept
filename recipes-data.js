@@ -28,7 +28,9 @@ window.RECIPES = {
     "gratin_dauphinois",
     "risotto_sbirraglia",
     "citroen_risotto_kip",
-    "paella_valenciana"
+    "paella_valenciana",
+    "crepes_suzette",
+    "reebout_grand_veneur"
   ],
   "recipes": {
     "butter_chicken": {
@@ -3266,6 +3268,347 @@ window.RECIPES = {
         "Haal van het vuur, dek af met een schone theedoek en laat 5 minuten rusten. Eet direct uit de pan."
       ],
       "note": "Geen konijn? Neem extra kippendijen. Echte Valenciana bevat geen chorizo, ui of zeevruchten. Gebruik een brede, ondiepe pan met een rijstlaag van ca. 1 cm; voor 4 personen een pan van ca. 40 cm. Met gewone paellarijst ca. 200 ml minder water dan bij bomba."
+    },
+    "crepes_suzette": {
+      "title": "Crêpes Suzette",
+      "keuken": "Frans",
+      "hoofdingredient": "Overig",
+      "categorie": "kerst",
+      "herkomst": "Delia Smith (BBC Food)",
+      "origineleNaam": "Classic crêpes suzette",
+      "bronUrl": "https://www.bbc.co.uk/food/recipes/classiccrepessuzette_66236",
+      "wijn": "Beerenauslese (uit de kelder)",
+      "time": "45 min",
+      "difficulty": "medium",
+      "difficultyLabel": "Gemiddeld",
+      "servings": 4,
+      "ingredients": [
+        {
+          "id": "ing-0",
+          "qty": 110.0,
+          "qtyMax": null,
+          "unit": "gram",
+          "rest": "bloem (voor de crêpes)"
+        },
+        {
+          "id": "ing-1",
+          "text": "Snufje zout"
+        },
+        {
+          "id": "ing-2",
+          "qty": 2.0,
+          "qtyMax": null,
+          "unit": null,
+          "rest": "eieren"
+        },
+        {
+          "id": "ing-3",
+          "qty": 200.0,
+          "qtyMax": null,
+          "unit": "ml",
+          "rest": "melk"
+        },
+        {
+          "id": "ing-4",
+          "qty": 75.0,
+          "qtyMax": null,
+          "unit": "ml",
+          "rest": "water"
+        },
+        {
+          "id": "ing-5",
+          "qty": 50.0,
+          "qtyMax": null,
+          "unit": "gram",
+          "rest": "boter (voor de crêpes)"
+        },
+        {
+          "id": "ing-6",
+          "qty": 1.0,
+          "qtyMax": null,
+          "unit": null,
+          "rest": "sinaasappel, alleen de rasp (voor het beslag)"
+        },
+        {
+          "id": "ing-7",
+          "qty": 1.0,
+          "qtyMax": null,
+          "unit": "eetlepel",
+          "rest": "fijne kristalsuiker (voor het beslag)"
+        },
+        {
+          "id": "ing-8",
+          "qty": 150.0,
+          "qtyMax": null,
+          "unit": "ml",
+          "rest": "sinaasappelsap (van 3-4 sinaasappels)"
+        },
+        {
+          "id": "ing-9",
+          "qty": 1.0,
+          "qtyMax": null,
+          "unit": null,
+          "rest": "sinaasappel, alleen de rasp (voor de saus)"
+        },
+        {
+          "id": "ing-10",
+          "qty": 1.0,
+          "qtyMax": null,
+          "unit": null,
+          "rest": "kleine citroen, rasp en sap"
+        },
+        {
+          "id": "ing-11",
+          "qty": 1.0,
+          "qtyMax": null,
+          "unit": "eetlepel",
+          "rest": "fijne kristalsuiker (voor de saus)"
+        },
+        {
+          "id": "ing-12",
+          "qty": 3.0,
+          "qtyMax": null,
+          "unit": "eetlepels",
+          "rest": "Grand Marnier, Cointreau of brandewijn"
+        },
+        {
+          "id": "ing-13",
+          "qty": 50.0,
+          "qtyMax": null,
+          "unit": "gram",
+          "rest": "ongezouten boter (voor de saus)"
+        },
+        {
+          "id": "ing-14",
+          "text": "Extra Grand Marnier, om te flamberen"
+        },
+        {
+          "id": "ing-15",
+          "text": "Vanille-ijs, om te serveren"
+        }
+      ],
+      "steps": [
+        "Zeef 110 gram bloem met een snufje zout in een grote kom. Maak een kuiltje, breek de eieren erin en klop ze los; werk de bloem van de rand er geleidelijk door.",
+        "Meng 200 ml melk met 75 ml water en klop dit beetje bij beetje door het beslag tot een glad, dun beslag (zo dik als lobbige room).",
+        "Smelt 50 gram boter. Klop 2 eetlepels gesmolten boter door het beslag en houd de rest apart om de pan in te vetten. Roer de sinaasappelrasp en de suiker door het beslag.",
+        "Maak een pan van 18 cm goed heet en zet het vuur dan middelhoog. Vet de pan in met keukenpapier en giet 2 eetlepels per crêpe in één keer in de pan; kantel tot de bodem dun bedekt is.",
+        "Bak ca. 30 seconden tot de rand goudbruin is, keer om en bak de andere kant een paar seconden. Reken op 4 crêpes per persoon. Stapel ze tussen bakpapier op een bord boven een pan zacht kokend water, zodat ze warm blijven.",
+        "Saus: meng het sinaasappelsap, de sinaasappelrasp, de rasp en het sap van de citroen, de suiker en de likeur. Zet de borden warm.",
+        "Smelt 50 gram ongezouten boter in de koekenpan, giet de saus erbij en verwarm heel zachtjes.",
+        "Leg een crêpe in de saus, laat warm worden en vouw hem twee keer dubbel tot een driehoek. Schuif hem naar de rand van de pan, kantel de pan zodat de saus terugloopt, en doe zo de volgende, tot alle crêpes in de saus gedrenkt zijn.",
+        "Flamberen (optioneel): verwarm een soeplepel, giet er buiten het vuur wat Grand Marnier in, verwarm kort en steek aan. Giet de vlammende likeur aan tafel over de crêpes.",
+        "Serveer op de warme borden met een bol vanille-ijs."
+      ],
+      "note": "Flamberen: zet de afzuigkap uit en houd haar en mouwen weg van de vlam."
+    },
+    "reebout_grand_veneur": {
+      "title": "Reebout grand veneur met witlof en kroketten",
+      "keuken": "Belgisch",
+      "hoofdingredient": "Overig",
+      "categorie": "kerst",
+      "herkomst": "Jeroen Meus (Dagelijkse Kost, VRT), aangepast voor reebout met bot in één pan",
+      "origineleNaam": "Hertengebraad Grand Veneur met verse kroketten en witloof",
+      "bronUrl": "https://dagelijksekost.vrt.be/gerechten/hertengebraad-grand-veneur-met-verse-kroketten-en-witloof",
+      "wijn": "Pommard (uit de kelder)",
+      "time": "1 uur 45 min",
+      "difficulty": "medium",
+      "difficultyLabel": "Gemiddeld",
+      "servings": 4,
+      "ingredients": [
+        {
+          "id": "ing-0",
+          "qty": 1.5,
+          "qtyMax": null,
+          "unit": "kilo",
+          "rest": "reebout met bot"
+        },
+        {
+          "id": "ing-1",
+          "qty": 750.0,
+          "qtyMax": null,
+          "unit": "ml",
+          "rest": "rode wijn (1 fles)"
+        },
+        {
+          "id": "ing-2",
+          "qty": 2.0,
+          "qtyMax": null,
+          "unit": null,
+          "rest": "wortels"
+        },
+        {
+          "id": "ing-3",
+          "qty": 1.0,
+          "qtyMax": null,
+          "unit": null,
+          "rest": "ui"
+        },
+        {
+          "id": "ing-4",
+          "qty": 4.0,
+          "qtyMax": null,
+          "unit": "tenen",
+          "rest": "knoflook"
+        },
+        {
+          "id": "ing-5",
+          "qty": 6.0,
+          "qtyMax": null,
+          "unit": null,
+          "rest": "jeneverbessen"
+        },
+        {
+          "id": "ing-6",
+          "qty": 4.0,
+          "qtyMax": null,
+          "unit": null,
+          "rest": "kruidnagels"
+        },
+        {
+          "id": "ing-7",
+          "qty": 2.0,
+          "qtyMax": null,
+          "unit": null,
+          "rest": "laurierblaadjes"
+        },
+        {
+          "id": "ing-8",
+          "qty": 4.0,
+          "qtyMax": null,
+          "unit": null,
+          "rest": "takjes tijm"
+        },
+        {
+          "id": "ing-9",
+          "qty": 30.0,
+          "qtyMax": null,
+          "unit": "gram",
+          "rest": "boter"
+        },
+        {
+          "id": "ing-10",
+          "qty": 100.0,
+          "qtyMax": null,
+          "unit": "ml",
+          "rest": "cognac"
+        },
+        {
+          "id": "ing-11",
+          "qty": 200.0,
+          "qtyMax": null,
+          "unit": "ml",
+          "rest": "wildfond"
+        },
+        {
+          "id": "ing-12",
+          "qty": 2.0,
+          "qtyMax": null,
+          "unit": "eetlepels",
+          "rest": "veenbessengelei"
+        },
+        {
+          "id": "ing-13",
+          "qty": 200.0,
+          "qtyMax": null,
+          "unit": "ml",
+          "rest": "room"
+        },
+        {
+          "id": "ing-14",
+          "qty": 2.0,
+          "qtyMax": null,
+          "unit": "eetlepels",
+          "rest": "steakpeper (naar smaak)"
+        },
+        {
+          "id": "ing-15",
+          "qty": 8.0,
+          "qtyMax": null,
+          "unit": null,
+          "rest": "stronken witlof (ca. 1 kilo)"
+        },
+        {
+          "id": "ing-16",
+          "qty": 2.0,
+          "qtyMax": null,
+          "unit": "eetlepels",
+          "rest": "mayonaise"
+        },
+        {
+          "id": "ing-17",
+          "qty": 1.0,
+          "qtyMax": null,
+          "unit": null,
+          "rest": "bosje bieslook"
+        },
+        {
+          "id": "ing-18",
+          "text": "Scheutje azijn, nootmuskaat, peper en zout"
+        },
+        {
+          "id": "ing-19",
+          "qty": 16.0,
+          "qtyMax": null,
+          "unit": null,
+          "rest": "kroketjes, kant-en-klaar (slager)"
+        },
+        {
+          "id": "ing-20",
+          "text": "Vleesthermometer"
+        }
+      ],
+      "steps": [
+        "De dag ervoor: schil de wortels, pel de ui en de knoflook en snijd alles grof. Leg de reebout in een grote kom of diepvrieszak met de groenten, jeneverbessen, kruidnagels, laurier en tijm en schenk er 750 ml rode wijn over. Laat 12 tot 24 uur marineren in de koelkast en keer de bout een paar keer.",
+        "Kerstdag: haal de bout 1 uur van tevoren uit de marinade, dep droog en bestrooi met peper en zout. Zeef de marinade en houd de wijn en de groenten apart. Verwarm de oven voor op 160 °C.",
+        "Smelt 30 gram boter in de Le Creuset en braad de bout in 10 minuten rondom bruin. Haal hem uit de pan.",
+        "Bak de groenten uit de marinade 5 minuten in dezelfde pan. Zet het vuur en de afzuigkap uit, schenk 100 ml cognac erbij en steek aan (houd de deksel bij de hand). Blus af met de wijn van de marinade en laat in 10 minuten tot de helft inkoken. Schenk 200 ml wildfond erbij.",
+        "Halveer 6 stronken witlof in de lengte, snijd de harde kern eruit en bestrooi met peper, zout en nootmuskaat.",
+        "Leg de bout terug in de pan met het witlof eromheen in de saus. Deksel erop en 45 tot 60 minuten in de oven, tot de kerntemperatuur in het dikste deel 55-57 °C is (thermometer niet tegen het bot). Keer het witlof halverwege.",
+        "Maak intussen de witlofsla: snijd 2 stronken witlof fijn en meng met 2 eetlepels mayonaise, fijngesneden bieslook, een scheutje azijn, peper en zout.",
+        "Haal de bout uit de pan, wikkel in aluminiumfolie en laat 15 minuten rusten. Schep het witlof in een warme schaal en dek af. Bak nu de kroketten in de airfryer of in de oven op 200 °C, volgens de verpakking.",
+        "Zeef de saus en druk de groenten goed uit. Doe de saus terug in de pan, voeg 2 eetlepels veenbessengelei en 200 ml room toe en laat op middelhoog vuur in 10 minuten inkoken tot de saus de lepel bedekt. Breng op smaak met steakpeper en zout.",
+        "Snijd het vlees in plakken van het bot. Serveer met het gestoofde witlof, de kroketten, de witlofsla en de saus."
+      ],
+      "note": "Past de bout niet in de pan, laat de poelier dan het schenkeleind afzagen en stoof dat stuk mee voor de saus."
     }
-  }
+  },
+  // Kerstmenu: per dag de gangen. Een gang verwijst naar een recept (slug, met "categorie": "kerst")
+  // of is alleen tekst (bv. een gang die gasten verzorgen). Optioneel per gang: wijn, notitie.
+  "kerstmenu": [
+    {
+      "dag": "1e kerstdag",
+      "gasten": "Wim en Marja",
+      "gangen": [
+        {
+          "gang": "Voorgerecht",
+          "tekst": "Krabcocktail",
+          "notitie": "Recept volgt"
+        },
+        {
+          "gang": "Dessert",
+          "recept": "crepes_suzette"
+        }
+      ]
+    },
+    {
+      "dag": "2e kerstdag",
+      "gasten": "Luuk en Marijke",
+      "gangen": [
+        {
+          "gang": "Voorgerecht",
+          "tekst": "Maakt Marijke",
+          "wijn": "Meursault (uit de kelder, wij nemen mee)"
+        },
+        {
+          "gang": "Hoofdgerecht",
+          "recept": "reebout_grand_veneur"
+        },
+        {
+          "gang": "Dessert",
+          "tekst": "Maakt Marijke",
+          "wijn": "Recioto (uit de kelder)"
+        }
+      ]
+    }
+  ]
 };

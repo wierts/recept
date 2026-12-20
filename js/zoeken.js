@@ -1,6 +1,6 @@
 // Zoekveld en filters op de startpagina. Filtert de kaarten op zoektekst, keuken, hoofdingrediënt
 // en tijd/favorieten, en onthoudt zoekopdracht, filters en scrollpositie zolang de app of het
-// tabblad open is, zodat je na een recept weer op dezelfde plek in de lijst terugkomt.
+// tabblad open is (ook welke tab, Recepten of Kerst, openstond), zodat je na een recept weer op dezelfde plek in de lijst terugkomt.
 // Moet worden aangeroepen nadat de kaarten en filterknoppen zijn opgebouwd (zie index.js).
 
 const STATE_KEY = 'recepten-index';
@@ -36,6 +36,7 @@ export function initZoeken() {
     try {
       const st = { q: searchInput.value, scroll: window.scrollY };
       GROUPS.forEach(g => { st[g] = document.body.dataset[g] || ''; });
+      st.tab = document.body.dataset.tab || '';
       sessionStorage.setItem(STATE_KEY, JSON.stringify(st));
     } catch (e) {}
   };
@@ -52,6 +53,11 @@ export function initZoeken() {
       document.body.dataset[g] = saved[g] || '';
       row.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'));
     });
+  }
+
+  if (saved && saved.tab) {
+    const tab = document.querySelector(`.tabs .tab[data-tab="${saved.tab}"]`);
+    if (tab) tab.click();
   }
 
   searchInput.addEventListener('input', filter);
