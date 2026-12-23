@@ -170,7 +170,8 @@
   body[data-tab="kerst"] #searchEmpty { display: none; }
   body:not([data-tab="kerst"]) #kerstView { display: none; }
   .kerst-dag { font-size: 1.2rem; margin: 28px 0 12px; color: var(--ink); }
-  .kerst-dag:first-child { margin-top: 0; }
+  .kerst-dag:first-child, .kerst-lijst-btn + .kerst-dag { margin-top: 0; }
+  .kerst-lijst-btn { margin-bottom: 24px; }
   .gang { display: flex; flex-direction: column; gap: 8px; }
   .gang-label { margin: 0; font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
   .gang .card { flex: 1; }

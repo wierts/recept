@@ -114,6 +114,22 @@ if (data && data.kerstmenu != null) {
       } else if (!g.tekst) w(`gang ${n + 1}: heeft geen recept en geen tekst`);
     });
   });
+  const k = data.kerstboodschappen;
+  if (k != null) {
+    const ids = new Set();
+    if (!Array.isArray(k.groepen) || !k.groepen.length) fout('kerstboodschappen: "groepen" ontbreekt of is leeg');
+    else k.groepen.forEach((g, n) => {
+      if (!g.naam) fout(`kerstboodschappen, groep ${n + 1}: "naam" ontbreekt`);
+      if (!Array.isArray(g.items) || !g.items.length) fout(`kerstboodschappen, groep "${g.naam}": geen items`);
+      else g.items.forEach(it => {
+        if (!/^k-[a-z0-9-]+$/.test(it.id || '')) fout(`kerstboodschappen: id "${it.id}" moet er zo uitzien: k-naam`);
+        else if (ids.has(it.id)) fout(`kerstboodschappen: id "${it.id}" komt dubbel voor`);
+        ids.add(it.id);
+        if (!it.text || typeof it.text !== 'string') fout(`kerstboodschappen: item ${it.id} heeft geen tekst`);
+      });
+    });
+    if (!exists('kerstlijst.html')) fout('kerstlijst.html ontbreekt (nodig voor kerstboodschappen)');
+  }
   slugs.filter(s => data.recipes[s].categorie === 'kerst' && !inMenu.has(s))
     .forEach(s => let_op(`${s} is een kerstrecept maar staat niet in het kerstmenu (dan zie je het nergens op de index)`));
 }

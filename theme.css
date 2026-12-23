@@ -126,6 +126,8 @@ ol.steps li.done::before{content:"✓"}
 .add-item input:focus{outline:none;border-color:var(--accent)}
 .add-item .btn{white-space:nowrap}
 .checklist-card li label{flex:1}
+.checklist-card li.groep-kop{display:block;padding:14px 8px 2px;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.checklist-card li.groep-kop:first-child{padding-top:4px}
 .remove-item{border:none;background:none;color:var(--muted);font-size:1rem;cursor:pointer;padding:4px 8px;border-radius:8px}
 .remove-item:hover{color:var(--ink);background:rgba(127,127,127,.12)}
 

@@ -3684,5 +3684,196 @@ window.RECIPES = {
         }
       ]
     }
-  ]
+  ],
+  // Eén boodschappenlijst voor alle kerstgerechten samen (kerstlijst.html), per winkelafdeling.
+  // Met de hand samengesteld: pas aan als een kerstrecept verandert. Item-id's niet hernummeren (afvinkstatus).
+  "kerstboodschappen": {
+    "titel": "Kerst (beide dagen)",
+    "toelichting": "Voor 4 personen per dag. De wijn uit de kelder staat er niet op.",
+    "groepen": [
+      {
+        "naam": "Poelier en vis",
+        "items": [
+          {
+            "id": "k-reebout",
+            "text": "Reebout met bot, ca. 1,5 kilo (evt. schenkeleind laten afzagen zodat hij in de Le Creuset past)"
+          },
+          {
+            "id": "k-krab",
+            "text": "300 gram krab"
+          },
+          {
+            "id": "k-kroketten",
+            "text": "16 kroketjes, kant-en-klaar"
+          }
+        ]
+      },
+      {
+        "naam": "Groente en fruit",
+        "items": [
+          {
+            "id": "k-sinaasappels",
+            "text": "5-6 sinaasappels (2 om te raspen, 3-4 voor 150 ml sap)"
+          },
+          {
+            "id": "k-citroenen",
+            "text": "2 citroenen (1 kleine voor de crêpes, 1 voor de krabcocktail)"
+          },
+          {
+            "id": "k-witlof",
+            "text": "8 stronken witlof (ca. 1 kilo)"
+          },
+          {
+            "id": "k-wortels",
+            "text": "2 wortels"
+          },
+          {
+            "id": "k-ui",
+            "text": "1 ui"
+          },
+          {
+            "id": "k-knoflook",
+            "text": "1 bol knoflook (4 tenen)"
+          },
+          {
+            "id": "k-bieslook",
+            "text": "1 bosje bieslook"
+          },
+          {
+            "id": "k-peterselie",
+            "text": "1 bosje peterselie"
+          },
+          {
+            "id": "k-tijm",
+            "text": "4 takjes tijm"
+          }
+        ]
+      },
+      {
+        "naam": "Zuivel en eieren",
+        "items": [
+          {
+            "id": "k-boter",
+            "text": "130 gram ongezouten roomboter (100 gram crêpes, 30 gram reebout)"
+          },
+          {
+            "id": "k-room",
+            "text": "250 ml slagroom (200 ml saus reebout, 3 eetlepels krabcocktail)"
+          },
+          {
+            "id": "k-melk",
+            "text": "200 ml melk"
+          },
+          {
+            "id": "k-eieren",
+            "text": "2 eieren"
+          },
+          {
+            "id": "k-ijs",
+            "text": "Vanille-ijs"
+          }
+        ]
+      },
+      {
+        "naam": "Houdbaar",
+        "items": [
+          {
+            "id": "k-bloem",
+            "text": "110 gram bloem"
+          },
+          {
+            "id": "k-suiker",
+            "text": "Fijne kristalsuiker (2 eetlepels)"
+          },
+          {
+            "id": "k-wildfond",
+            "text": "200 ml wildfond"
+          },
+          {
+            "id": "k-veenbes",
+            "text": "Veenbessengelei (2 eetlepels)"
+          },
+          {
+            "id": "k-mayonaise",
+            "text": "Mayonaise (ca. 80 ml: 50 ml krabcocktail, 2 eetlepels witlofsla)"
+          },
+          {
+            "id": "k-tomatenpuree",
+            "text": "Tomatenpuree (1 eetlepel)"
+          },
+          {
+            "id": "k-worcester",
+            "text": "Worcestersaus"
+          }
+        ]
+      },
+      {
+        "naam": "Kruiden en specerijen",
+        "items": [
+          {
+            "id": "k-jeneverbes",
+            "text": "Jeneverbessen (6)"
+          },
+          {
+            "id": "k-kruidnagel",
+            "text": "Kruidnagels (4)"
+          },
+          {
+            "id": "k-laurier",
+            "text": "2 laurierblaadjes"
+          },
+          {
+            "id": "k-steakpeper",
+            "text": "Steakpeper"
+          },
+          {
+            "id": "k-nootmuskaat",
+            "text": "Nootmuskaat"
+          },
+          {
+            "id": "k-paprika",
+            "text": "Paprikapoeder"
+          },
+          {
+            "id": "k-basis",
+            "text": "Azijn, zout en peper"
+          }
+        ]
+      },
+      {
+        "naam": "Drank voor in de keuken",
+        "items": [
+          {
+            "id": "k-kookwijn",
+            "text": "1 fles rode wijn om te marineren (kookwijn, niet de Pommard)"
+          },
+          {
+            "id": "k-cognac",
+            "text": "Cognac (100 ml)"
+          },
+          {
+            "id": "k-grandmarnier",
+            "text": "Grand Marnier (3 eetlepels + extra om te flamberen)"
+          },
+          {
+            "id": "k-whisky",
+            "text": "Whisky (2 eetlepels)"
+          }
+        ]
+      },
+      {
+        "naam": "Huishoudelijk",
+        "items": [
+          {
+            "id": "k-thermometer",
+            "text": "Vleesthermometer"
+          },
+          {
+            "id": "k-papier",
+            "text": "Bakpapier, aluminiumfolie en keukenpapier"
+          }
+        ]
+      }
+    ]
+  }
 };

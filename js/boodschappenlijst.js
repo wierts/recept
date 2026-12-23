@@ -4,6 +4,17 @@ import { ingredientLabel, baseServings } from './schalen.js';
 import { readJSON, writeJSON } from './opslag.js';
 import { renderServingsControl } from './porties.js';
 
+// De gezamenlijke kerstlijst (kerstlijst.html): alle groepen achter elkaar als één lijst met kopjes.
+export function initKerstlijst(data) {
+  const k = data.kerstboodschappen;
+  if (!k) return;
+  const ingredients = [];
+  (k.groepen || []).forEach(g => (g.items || []).forEach(it => ingredients.push({ id: it.id, text: it.text, groep: g.naam })));
+  initBoodschappenlijst('kerst', { title: k.titel || 'Kerst', ingredients });
+  const sub = document.getElementById('listSubtitle');
+  if (sub && k.toelichting) sub.textContent = k.toelichting;
+}
+
 export function initBoodschappenlijst(slug, recipe) {
   document.title = `Boodschappenlijst – ${recipe.title}`;
   const titleEl = document.getElementById('listTitle');
@@ -20,7 +31,7 @@ export function initBoodschappenlijst(slug, recipe) {
   function saveCustom() { writeJSON(STORAGE_KEY + '-custom', customItems); }
 
   function allItems(factor) {
-    const base = recipe.ingredients.map(item => ({ id: item.id, label: ingredientLabel(item, factor, recipe) }));
+    const base = recipe.ingredients.map(item => ({ id: item.id, label: ingredientLabel(item, factor, recipe), groep: item.groep }));
     return base.concat(customItems.map(c => ({ id: c.id, label: c.label, custom: true })));
   }
 
@@ -60,7 +71,17 @@ export function initBoodschappenlijst(slug, recipe) {
     });
 
     const ul = document.createElement('ul');
+    let groep = null;
     allItems(currentFactor).forEach(it => {
+      // Optionele kopjes (bv. per winkelafdeling); eigen items komen onder "Eigen items".
+      const g = it.custom ? (recipe.ingredients.some(i => i.groep) ? 'Eigen items' : null) : (it.groep || null);
+      if (g && g !== groep) {
+        const kop = document.createElement('li');
+        kop.className = 'groep-kop';
+        kop.textContent = g;
+        ul.appendChild(kop);
+      }
+      groep = g;
       const li = document.createElement('li');
       const cb = document.createElement('input');
       cb.type = 'checkbox';
@@ -138,7 +159,13 @@ export function initBoodschappenlijst(slug, recipe) {
   });
   if (shareBtn) shareBtn.addEventListener('click', async () => {
     const items = allItems(currentFactor);
-    const lines = items.map(x => `${state[x.id] ? '[x]' : '[ ]'} ${x.label}`).join('\n');
+    let vorige = null;
+    const lines = items.map(x => {
+      const g = x.custom ? (items.some(i => i.groep) ? 'Eigen items' : null) : (x.groep || null);
+      const kop = g && g !== vorige ? `\n${g}\n` : '';
+      vorige = g || vorige;
+      return `${kop}${state[x.id] ? '[x]' : '[ ]'} ${x.label}`;
+    }).join('\n').trim();
     const text = `${recipe.title} – Boodschappenlijst\n\n${lines}`;
     // Op iPhone/iPad het deelmenu (WhatsApp, Berichten, Notities…); anders naar het klembord.
     if (navigator.share) {

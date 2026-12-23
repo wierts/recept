@@ -1,7 +1,8 @@
-const CACHE_NAME = 'recepten-checklist-v23';
+const CACHE_NAME = 'recepten-checklist-v24';
 const ASSETS = [
   "./",
   "./index.html",
+  "./kerstlijst.html",
   "./manifest.webmanifest",
   "./sw.js",
   "./theme.css",

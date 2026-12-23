@@ -1,7 +1,20 @@
 {
-  "versie": "1.9.1",
-  "datum": "2026-12-20",
+  "versie": "1.10.0",
+  "datum": "2026-12-23",
   "geschiedenis": [
+    {
+      "versie": "1.10.0",
+      "datum": "2026-12-23",
+      "soort": "verbetering",
+      "omschrijving": "Eén boodschappenlijst voor alle kerstgerechten van beide dagen, per winkelafdeling en met dezelfde ingrediënten samengevoegd. Te openen met de knop bovenaan de kersttab.",
+      "commits": [
+        {
+          "hash": "",
+          "datum": "2026-12-23",
+          "titel": "v1.10.0 – Gezamenlijke kerst-boodschappenlijst (deze versie)"
+        }
+      ]
+    },
     {
       "versie": "1.9.1",
       "datum": "2026-12-20",
@@ -9,9 +22,9 @@
       "omschrijving": "Krabcocktail: de saus wordt nu met whisky gemaakt in plaats van sherry.",
       "commits": [
         {
-          "hash": "",
-          "datum": "2026-12-20",
-          "titel": "v1.9.1 – Krabcocktail met whisky in plaats van sherry (deze versie)"
+          "hash": "824483a",
+          "datum": "2026-12-20 19:17",
+          "titel": "v1.9.1 – Krabcocktail met whisky in plaats van sherry"
         }
       ]
     },

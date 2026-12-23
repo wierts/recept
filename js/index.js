@@ -134,6 +134,13 @@ function renderKerst(data, favs) {
   const view = document.createElement('section');
   view.id = 'kerstView';
   view.className = 'kerst-view';
+  if (data.kerstboodschappen) {
+    const a = document.createElement('a');
+    a.href = 'kerstlijst.html';
+    a.className = 'btn kerst-lijst-btn';
+    a.textContent = '🛒 Boodschappenlijst voor beide dagen';
+    view.appendChild(a);
+  }
   (data.kerstmenu || []).forEach(dag => {
     const h = document.createElement('h2');
     h.className = 'kerst-dag';

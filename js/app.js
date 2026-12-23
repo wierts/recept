@@ -1,9 +1,9 @@
 // Startpunt van de app: kiest op grond van <body data-page="…"> welk onderdeel de pagina opbouwt.
-//   index → startpagina | kook → kookinstructies | lijst → boodschappenlijst
+//   index → startpagina | kook → kookinstructies | lijst → boodschappenlijst | kerstlijst → kerst-boodschappenlijst
 // De receptdata staat in recipes-data.js (window.RECIPES), de rest in de modules in deze map.
 import { initIndex } from './index.js';
 import { initKookinstructies } from './kookinstructies.js';
-import { initBoodschappenlijst } from './boodschappenlijst.js';
+import { initBoodschappenlijst, initKerstlijst } from './boodschappenlijst.js';
 
 function start() {
   const data = window.RECIPES;
@@ -11,6 +11,10 @@ function start() {
   const body = document.body;
   if (body.dataset.page === 'index') {
     initIndex(data);
+    return;
+  }
+  if (body.dataset.page === 'kerstlijst') {
+    initKerstlijst(data);
     return;
   }
   const slug = body.dataset.recipe;
