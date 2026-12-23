@@ -1,7 +1,20 @@
 {
-  "versie": "1.10.1",
+  "versie": "1.11.0",
   "datum": "2026-12-23",
   "geschiedenis": [
+    {
+      "versie": "1.11.0",
+      "datum": "2026-12-23",
+      "soort": "verbetering",
+      "omschrijving": "In de kookinstructies van de kerstrecepten staat nu achter elke hoeveelheid ook het gewicht in gram, bijvoorbeeld '2 eetlepels (ca. 40 gram) veenbessengelei'. Schaalt mee met het aantal personen.",
+      "commits": [
+        {
+          "hash": "",
+          "datum": "2026-12-23",
+          "titel": "v1.11.0 – Grammen in de kookinstructies van de kerstrecepten (deze versie)"
+        }
+      ]
+    },
     {
       "versie": "1.10.1",
       "datum": "2026-12-23",
@@ -9,9 +22,9 @@
       "omschrijving": "Na een update laadt de app meteen alle nieuwe bestanden, in plaats van soms nog een tijdje een mix van oud en nieuw te tonen.",
       "commits": [
         {
-          "hash": "",
-          "datum": "2026-12-23",
-          "titel": "v1.10.1 – Updates direct volledig zichtbaar (deze versie)"
+          "hash": "b1b1166",
+          "datum": "2026-12-23 11:18",
+          "titel": "v1.10.1 – Updates direct volledig zichtbaar"
         }
       ]
     },

@@ -3389,16 +3389,16 @@ window.RECIPES = {
         }
       ],
       "steps": [
-        "Zeef 110 gram bloem met een snufje zout in een grote kom. Maak een kuiltje, breek de eieren erin en klop ze los; werk de bloem van de rand er geleidelijk door.",
-        "Meng 200 ml melk met 75 ml water en klop dit beetje bij beetje door het beslag tot een glad, dun beslag (zo dik als lobbige room).",
-        "Smelt 50 gram boter. Klop 2 eetlepels gesmolten boter door het beslag en houd de rest apart om de pan in te vetten. Roer de sinaasappelrasp en de suiker door het beslag.",
-        "Maak een pan van 18 cm goed heet en zet het vuur dan middelhoog. Vet de pan in met keukenpapier en giet 2 eetlepels per crêpe in één keer in de pan; kantel tot de bodem dun bedekt is.",
+        "Zeef 110 gram bloem met een snufje zout in een grote kom. Maak een kuiltje, breek 2 eieren (ca. 110 gram zonder schaal) erin en klop ze los; werk de bloem van de rand er geleidelijk door.",
+        "Meng 200 ml (ca. 205 gram) melk met 75 ml (ca. 75 gram) water en klop dit beetje bij beetje door het beslag tot een glad, dun beslag (zo dik als lobbige room).",
+        "Smelt 50 gram boter. Klop 2 eetlepels (ca. 25 gram) gesmolten boter door het beslag en houd de rest apart om de pan in te vetten. Roer de rasp van 1 sinaasappel (ca. 5 gram) en 1 eetlepel (ca. 12 gram) suiker door het beslag.",
+        "Maak een pan van 18 cm goed heet en zet het vuur dan middelhoog. Vet de pan in met keukenpapier en giet 2 eetlepels per crêpe (ca. 30 gram per crêpe) in één keer in de pan; kantel tot de bodem dun bedekt is.",
         "Bak ca. 30 seconden tot de rand goudbruin is, keer om en bak de andere kant een paar seconden. Reken op 4 crêpes per persoon. Stapel ze tussen bakpapier op een bord boven een pan zacht kokend water, zodat ze warm blijven.",
-        "Saus: meng het sinaasappelsap, de sinaasappelrasp, de rasp en het sap van de citroen, de suiker en de likeur. Zet de borden warm.",
+        "Saus: meng 150 ml (ca. 155 gram) sinaasappelsap, de rasp van 1 sinaasappel (ca. 5 gram), de rasp en het sap van 1 citroen (ca. 30 gram sap), 1 eetlepel (ca. 12 gram) suiker en 3 eetlepels (ca. 45 gram) likeur. Zet de borden warm.",
         "Smelt 50 gram ongezouten boter in de koekenpan, giet de saus erbij en verwarm heel zachtjes.",
         "Leg een crêpe in de saus, laat warm worden en vouw hem twee keer dubbel tot een driehoek. Schuif hem naar de rand van de pan, kantel de pan zodat de saus terugloopt, en doe zo de volgende, tot alle crêpes in de saus gedrenkt zijn.",
         "Flamberen (optioneel): verwarm een soeplepel, giet er buiten het vuur wat Grand Marnier in, verwarm kort en steek aan. Giet de vlammende likeur aan tafel over de crêpes.",
-        "Serveer op de warme borden met een bol vanille-ijs."
+        "Serveer op de warme borden met een bol vanille-ijs per persoon (ca. 50 gram per bol)."
       ],
       "note": "Flamberen: zet de afzuigkap uit en houd haar en mouwen weg van de vlam."
     },
@@ -3559,15 +3559,15 @@ window.RECIPES = {
         }
       ],
       "steps": [
-        "De dag ervoor: schil de wortels, pel de ui en de knoflook en snijd alles grof. Leg de reebout in een grote kom of diepvrieszak met de groenten, jeneverbessen, kruidnagels, laurier en tijm en schenk er 750 ml rode wijn over. Laat 12 tot 24 uur marineren in de koelkast en keer de bout een paar keer.",
+        "De dag ervoor: schil 2 wortels (ca. 200 gram), pel 1 ui (ca. 150 gram) en 4 tenen knoflook (ca. 20 gram) en snijd alles grof. Leg de reebout (ca. 1,5 kilo) in een grote kom of diepvrieszak met de groenten, jeneverbessen, kruidnagels, laurier en tijm en schenk er 750 ml (ca. 750 gram) rode wijn over. Laat 12 tot 24 uur marineren in de koelkast en keer de bout een paar keer.",
         "Kerstdag: haal de bout 1 uur van tevoren uit de marinade, dep droog en bestrooi met peper en zout. Zeef de marinade en houd de wijn en de groenten apart. Verwarm de oven voor op 160 °C.",
         "Smelt 30 gram boter in de Le Creuset en braad de bout in 10 minuten rondom bruin. Haal hem uit de pan.",
-        "Bak de groenten uit de marinade 5 minuten in dezelfde pan. Zet het vuur en de afzuigkap uit, schenk 100 ml cognac erbij en steek aan (houd de deksel bij de hand). Blus af met de wijn van de marinade en laat in 10 minuten tot de helft inkoken. Schenk 200 ml wildfond erbij.",
-        "Halveer 6 stronken witlof in de lengte, snijd de harde kern eruit en bestrooi met peper, zout en nootmuskaat.",
+        "Bak de groenten uit de marinade 5 minuten in dezelfde pan. Zet het vuur en de afzuigkap uit, schenk 100 ml (ca. 95 gram) cognac erbij en steek aan (houd de deksel bij de hand). Blus af met de wijn van de marinade en laat in 10 minuten tot de helft inkoken. Schenk 200 ml (ca. 200 gram) wildfond erbij.",
+        "Halveer 6 stronken (ca. 750 gram) witlof in de lengte, snijd de harde kern eruit en bestrooi met peper, zout en nootmuskaat.",
         "Leg de bout terug in de pan met het witlof eromheen in de saus. Deksel erop en 45 tot 60 minuten in de oven, tot de kerntemperatuur in het dikste deel 55-57 °C is (thermometer niet tegen het bot). Keer het witlof halverwege.",
-        "Maak intussen de witlofsla: snijd 2 stronken witlof fijn en meng met 2 eetlepels mayonaise, fijngesneden bieslook, een scheutje azijn, peper en zout.",
+        "Maak intussen de witlofsla: snijd 2 stronken (ca. 250 gram) witlof fijn en meng met 2 eetlepels (ca. 30 gram) mayonaise, 1 bosje (ca. 20 gram) fijngesneden bieslook, een scheutje azijn, peper en zout.",
         "Haal de bout uit de pan, wikkel in aluminiumfolie en laat 15 minuten rusten. Schep het witlof in een warme schaal en dek af. Bak nu de kroketten in de airfryer of in de oven op 200 °C, volgens de verpakking.",
-        "Zeef de saus en druk de groenten goed uit. Doe de saus terug in de pan, voeg 2 eetlepels veenbessengelei en 200 ml room toe en laat op middelhoog vuur in 10 minuten inkoken tot de saus de lepel bedekt. Breng op smaak met steakpeper en zout.",
+        "Zeef de saus en druk de groenten goed uit. Doe de saus terug in de pan, voeg 2 eetlepels (ca. 40 gram) veenbessengelei en 200 ml (ca. 200 gram) room toe en laat op middelhoog vuur in 10 minuten inkoken tot de saus de lepel bedekt. Breng op smaak met steakpeper en zout.",
         "Snijd het vlees in plakken van het bot. Serveer met het gestoofde witlof, de kroketten, de witlofsla en de saus."
       ],
       "note": "Past de bout niet in de pan, laat de poelier dan het schenkeleind afzagen en stoof dat stuk mee voor de saus."
@@ -3640,9 +3640,9 @@ window.RECIPES = {
         }
       ],
       "steps": [
-        "Vermeng 50 ml mayonaise met 3 eetlepels slagroom, 2 eetlepels whisky, wat paprikapoeder en 1 eetlepel tomatenpuree.",
+        "Vermeng 50 ml (ca. 45 gram) mayonaise met 3 eetlepels (ca. 45 gram) slagroom, 2 eetlepels (ca. 30 gram) whisky, wat paprikapoeder en 1 eetlepel (ca. 15 gram) tomatenpuree.",
         "Breng op smaak met enkele druppels Worcestersaus en citroensap.",
-        "Schep de saus door of over 300 gram krab en bestrooi met 1 eetlepel fijngehakte peterselie."
+        "Schep de saus door of over 300 gram krab en bestrooi met 1 eetlepel (ca. 4 gram) fijngehakte peterselie."
       ],
       "note": "Kan ook met garnalen in plaats van krab; op het briefje stond eerst garnalen."
     }

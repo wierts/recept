@@ -150,7 +150,7 @@ const PLURALS = {
   eetlepel: 'eetlepels', theelepel: 'theelepels', teen: 'tenen', teentje: 'teentjes', kopje: 'kopjes',
   blikje: 'blikjes', blik: 'blikken', stuk: 'stukken', stukje: 'stukjes', takje: 'takjes', blaadje: 'blaadjes',
   klontje: 'klontjes', handje: 'handjes', ei: 'eieren', ui: 'uien', citroen: 'citroenen', limoen: 'limoenen',
-  sjalot: 'sjalotten', stronk: 'stronken', aubergine: 'aubergines', spriet: 'sprieten', kom: 'kommen', kippenpoot: 'kippenpoten'
+  sjalot: 'sjalotten', stronk: 'stronken', wortel: 'wortels', aubergine: 'aubergines', spriet: 'sprieten', kom: 'kommen', kippenpoot: 'kippenpoten'
 };
 const SINGULARS = Object.fromEntries(Object.entries(PLURALS).map(([a, b]) => [b, a]));
 const ADJ = { klein: 'kleine', groot: 'grote' };
