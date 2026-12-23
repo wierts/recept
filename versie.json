@@ -1,7 +1,20 @@
 {
-  "versie": "1.10.0",
+  "versie": "1.10.1",
   "datum": "2026-12-23",
   "geschiedenis": [
+    {
+      "versie": "1.10.1",
+      "datum": "2026-12-23",
+      "soort": "fix",
+      "omschrijving": "Na een update laadt de app meteen alle nieuwe bestanden, in plaats van soms nog een tijdje een mix van oud en nieuw te tonen.",
+      "commits": [
+        {
+          "hash": "",
+          "datum": "2026-12-23",
+          "titel": "v1.10.1 – Updates direct volledig zichtbaar (deze versie)"
+        }
+      ]
+    },
     {
       "versie": "1.10.0",
       "datum": "2026-12-23",
@@ -9,9 +22,9 @@
       "omschrijving": "Eén boodschappenlijst voor alle kerstgerechten van beide dagen, per winkelafdeling en met dezelfde ingrediënten samengevoegd. Te openen met de knop bovenaan de kersttab.",
       "commits": [
         {
-          "hash": "",
-          "datum": "2026-12-23",
-          "titel": "v1.10.0 – Gezamenlijke kerst-boodschappenlijst (deze versie)"
+          "hash": "043ad9b",
+          "datum": "2026-12-23 11:08",
+          "titel": "v1.10.0 – Gezamenlijke kerst-boodschappenlijst"
         }
       ]
     },

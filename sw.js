@@ -1,4 +1,4 @@
-const CACHE_NAME = 'recepten-checklist-v24';
+const CACHE_NAME = 'recepten-checklist-v25';
 const ASSETS = [
   "./",
   "./index.html",
@@ -83,7 +83,8 @@ const ASSETS = [
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
-    caches.open(CACHE_NAME).then(cache => cache.addAll(ASSETS))
+    // cache: 'reload' haalt elk bestand vers op, niet uit de HTTP-cache van de browser.
+    caches.open(CACHE_NAME).then(cache => cache.addAll(ASSETS.map(a => new Request(a, { cache: 'reload' }))))
   );
   self.skipWaiting();
 });
@@ -97,12 +98,16 @@ self.addEventListener('activate', (e) => {
 
 // Netwerk eerst: met internet altijd de nieuwste versie (en de cache wordt bijgewerkt),
 // zonder internet de opgeslagen versie. Zo is een update direct zichtbaar na het openen.
+// cache: 'no-cache' laat de browser altijd bij de server controleren of een bestand nieuwer is
+// (GitHub Pages laat bestanden anders 10 minuten bewaren, waardoor je half oud en half nieuw kon zien).
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
   const url = new URL(e.request.url);
   if (url.origin !== location.origin) return;
   e.respondWith(
-    fetch(e.request).then(resp => {
+    fetch(e.request.mode === 'navigate'
+      ? new Request(e.request.url, { cache: 'no-cache', credentials: 'same-origin' })
+      : new Request(e.request, { cache: 'no-cache' })).then(resp => {
       if (resp.ok) {
         const copy = resp.clone();
         caches.open(CACHE_NAME).then(cache => cache.put(e.request, copy));
